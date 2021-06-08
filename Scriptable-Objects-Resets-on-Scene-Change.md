@@ -24,6 +24,6 @@ public class Foobar : ScriptableObject
      ...
  }
 ```
-Works Like a carm !
+Works Like a charm !
 
 
